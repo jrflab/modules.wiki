@@ -27,3 +27,12 @@ SCC1T   SCC1T_ACTGAT4003
 SCC1T   SCC1T_ACTGAT4004
 SCC1T   SCC1T_ACTGAT4005
 ```
+# Alignment
+For RNASeq
+```
+make bowtie
+```
+Otherwise
+```
+make bwa
+```
