@@ -30,7 +30,8 @@ SCC1T   SCC1T_ACTGAT4005
 
 # Execute single submodule
 1. Navigate to root directory of the local repo
-2. Execute simulated compilation ```make -nf /full/path/to/make.mk``` [-f to specify specific files, -n to perform print-only run]
+2. Execute simulated compilation ```make -nf /full/path/to/make.mk```
+[-f to specify specific files, -n to perform print-only run]
 
 # Alignment
 For RNASeq
