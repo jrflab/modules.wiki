@@ -62,8 +62,8 @@ Otherwise
 ```
 make bwamem
 ```
-
-# Exome/MSK-IMPACT/breast panel or any other solution capture based DNA sequencing method
+# Case-Specific Workflows
+## Exome/MSK-IMPACT/breast panel or any other solution capture based DNA sequencing method
 1. align
 ```make bwamem```
 2. QC
