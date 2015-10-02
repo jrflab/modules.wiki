@@ -43,3 +43,13 @@ Otherwise
 ```
 make bwamem
 ```
+
+# Exome/MSK-IMPACT/breast panel or any other solution capture based DNA sequencing method
+1. align
+```make bwamem```
+2. QC
+```make bam_interval_metrics fastqc snpcaller```
+3. call mutations
+```make mutect strelka varscanTN merge_strelka_varscan mutation_summary```
+4. call CNAs
+```make facets```
