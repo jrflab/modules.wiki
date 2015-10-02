@@ -28,6 +28,25 @@ SCC1T   SCC1T_ACTGAT4004
 SCC1T   SCC1T_ACTGAT4005
 ```
 
+## Trim fastq
+
+If you need to trim the reads before aligning you can do so as follows.
+
+Rename the `fastq` dir:
+
+```
+mv fastq unprocessed_fastq
+```
+
+Change `config.inc`. If you for instance want to remove 30 bases from both ends of the read add the following two lines:
+
+```
+TRIM_READS = true
+TRIM_OPTS = -s 30 -e 30
+```
+
+Afterwards you can [align](#Alignment) the reads.
+
 # Execute single submodule
 1. Navigate to root directory of the local repo
 2. Execute simulated compilation [-f to specify specific files, -n to perform print-only run]
