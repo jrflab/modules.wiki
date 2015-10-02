@@ -41,5 +41,5 @@ make bowtie
 ```
 Otherwise
 ```
-make bwa
+make bwamem
 ```
