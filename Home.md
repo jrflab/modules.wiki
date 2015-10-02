@@ -45,7 +45,7 @@ TRIM_READS = true
 TRIM_OPTS = -s 30 -e 30
 ```
 
-Afterwards you can [align](#Alignment) the reads.
+Afterwards you can [align](#alignment) the reads.
 
 # Execute single submodule
 1. Navigate to root directory of the local repo
