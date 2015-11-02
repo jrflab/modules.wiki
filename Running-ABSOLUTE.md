@@ -1,0 +1,31 @@
+# ABSOLUTE
+## Choosing input source
+ABSOLUTE uses copy number data from a variety of different programs, specify which one you want to use in the your `config.inc` file. For facets for instance you can add the line: `USE_FACETS_COPYNUM = true` to your `config.inc` file. This variable is used [here in the code](https://github.com/raylim/modules/blob/master/clonality/absoluteSeq.mk#L32). Please see the code for other options of input files. At the time of writing varscan, titan, facets and oncoscan are all supported. 
+
+## Run ABSOLUTE
+```
+make absolute_seq
+```
+
+## Review
+After running `absolute_seq`, view the solutions proposed in `absolute/results/{samplename}.ABSOLUTE_plot.pdf`. To pick a solution for each of the samples, copy the calls txt file:
+```
+cp absolute/review/all.PP-calls_tab.txt absolute/review/all.PP-calls_tab.reviewed.txt
+```
+Then add an extra column at the start of each line (except the header) in the `.reviewed.` file. In that column specify the index of the solution you picked (1-based indexing, **not** zero-based). For example the third solution for sample ABC1T would be:
+```
+array   sample  call status purity  ploidy  Genome doublings    delta   Coverage for 80% power  Cancer DNA fraction Subclonal genome fraction   tau E_CR
+3  ABC1T_ABC1N ABC1T_ABC1N called  0.62    1.13    0   0.43    9   0.48    0   1.11185614885492    0
+```
+Once you are done reviewing run:
+```
+make -f modules/clonality/absoluteSeq.mk absolute_reviewed
+```
+to get the results in `absolute/reviewed/`
+
+## Add results to excel mutations table
+If you want to add the cancer cell fraction column of each mutation to the summary excel of the pipeline add the following line to your `config.inc`:
+```
+EXCEL_MERGE_ABSOLUTE = true
+```
+This variable is used [here in the code](https://github.com/raylim/modules/blob/master/excel/mutationSummary.mk#L19).
