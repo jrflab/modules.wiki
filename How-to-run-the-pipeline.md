@@ -6,7 +6,9 @@ Assuming you are working on our cluster with all dependencies installed. Go to t
 wget -qO- https://raw.githubusercontent.com/raylim/modules/master/scripts/initProject.pl | perl
 ```
 
-Various options can be set in the created `config.inc` file.
+# Setting options
+
+Various options can be set in the created `config.inc` file.  For example, the `REF` variable can be set to `mm10`, and `EXOME` can be set to `true` or `false`.  Paths to various binaries can be set in the `modules/config.inc` file.
 
 # Prepare fastq files
 Copy all `fastq` files to `rawdata` directory.
