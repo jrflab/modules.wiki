@@ -51,11 +51,20 @@ TRIM_OPTS = -s 30 -e 30
 
 Afterwards you can [align](#alignment) the reads.
 
+
 # Execute single submodule
 1. Navigate to root directory of the local repo
 2. Execute simulated compilation [-f to specify specific files, -n to perform print-only run]
 
 ```make -nf /full/path/to/make.mk```
+
+Modules can also be run by specifying the name of the module (listed in `modules/Makefile`).
+
+e.g. ```make bwamem```
+
+# Executing a sequence of submodules
+
+```make bwamem && make -j 10 bam_interval_metrics fastqc snpcaller mutect strelka varscanTN facets && make merge_strelka_varscan mutation_summary```
 
 # Alignment
 For RNASeq
@@ -90,8 +99,3 @@ make recurrent_mutations
 ```make mutect strelka varscanTN merge_strelka_varscan mutation_summary```
 4. call CNAs
 ```make facets```
-
-Running the workflows in sequence:
-```make bwamem && make -j 10 bam_interval_metrics fastqc snpcaller mutect strelka varscanTN facets && make merge_strelka_varscan mutation_summary```
-
-To interrupt a running workflow, find the pid of the make process (with `ps` or save `$!` after running make) and type ```kill -- -{pid}```.  An alternative if you have the controlling shell with the make job, is to terminate it there.  While make should handle being killed gracefully, it is nonetheless prudent to check for truncated, or 0-size files that are left behind.
