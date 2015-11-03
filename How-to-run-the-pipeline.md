@@ -52,7 +52,8 @@ TRIM_OPTS = -s 30 -e 30
 Afterwards you can [align](#alignment) the reads.
 
 
-# Execute single submodule
+# Executing submodules
+## A single submodule
 1. Navigate to root directory of the local repo
 2. Execute simulated compilation [-f to specify specific files, -n to perform print-only run]
 
@@ -62,7 +63,7 @@ Modules can also be run by specifying the name of the module (listed in `modules
 
 e.g. ```make bwamem```
 
-# Executing a sequence of submodules
+## A sequence of submodules
 
 ```make bwamem && make -j 10 bam_interval_metrics fastqc snpcaller mutect strelka varscanTN facets && make merge_strelka_varscan mutation_summary```
 
