@@ -8,7 +8,7 @@ make facets
 ## troubleshooting facets
 If the default facets run results in poor segmentation facets should be re-run with an adjustment flag.
 ```
-FACETS_PRE_CVAL=150
+make facets FACETS_PRE_CVAL=150
 ```
 The default is set to 50. For targeted sequencing, this value can be set lower, for exomes facets can be set higher. 150 is a reasonable value for very noisy exome data.
 
