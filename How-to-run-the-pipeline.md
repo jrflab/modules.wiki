@@ -85,7 +85,7 @@ Generate an excel with all snv and indel mutations
 ```
 make mutation_summary
 ```
-## Revertant mutations
+## Recurrent mutations
 Generate a heatmap with all recurrent nonsynonymous mutations in `recurrent_mutations/` as well as tsvs of the data that the plot is based on:
 ```
 make recurrent_mutations
