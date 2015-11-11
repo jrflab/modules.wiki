@@ -16,6 +16,7 @@ Please perform the following steps:
 6. Get on our [Slack channel](https://jrflab.slack.com/) to chat
 7. The pipeline determines whether each generated file is the same across all the nodes in the cluster after every completed task. This is to prevent prevent inconsistencies among the nodes. The distributed file system should do that, but it is not thorough enough. It is therefore necessary that the pipeline can access all the nodes in the cluster without a password. Make sure that you can ssh to nodes e01-e06 from saba2 using your SSH key.
   * More secure method: run
+    
     ```
     eval `ssh-agent`
     ssh-add
