@@ -3,7 +3,7 @@ Welcome to the modules wiki!
 # Initialize pipeline
 Assuming you are working on our cluster with all dependencies installed. Go to the project dir and run:
 ```
-wget -qO- https://raw.githubusercontent.com/raylim/modules/master/scripts/initProject.pl | perl
+wget -qO- https://raw.githubusercontent.com/jrflab/modules/master/scripts/initProject.pl | perl
 ```
 
 # Setting options
