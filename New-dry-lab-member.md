@@ -22,6 +22,8 @@ Please perform the following steps:
     ssh-add
     ```
     every time before running the pipeline to allow password-less ssh login.
-  * Alternate, easier, lazy version: Generate a ssh key on saba2 using `ssh-keygen` without a passkey, and add your public key to the authorized list using ```cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys```.  Finally, ssh to nodes `e01` to `e06` and ensure password-less `ssh` is working.
+  * Alternate, easier, lazy version: Generate a ssh key on saba2 using `ssh-keygen` without a passkey, and add your public key to the authorized list using 
+
+```cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys```.  Finally, ssh to nodes `e01` to `e06` and ensure password-less `ssh` is working.
 
 
