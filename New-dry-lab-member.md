@@ -27,6 +27,6 @@ Please perform the following steps:
     ```
     cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
     ```
-    Finally, ssh to nodes `e01` to `e06` and ensure password-less `ssh` is working.
+    Finally, ssh to nodes `e01` to `e06` and ensure password-less ssh is working.
 
 
