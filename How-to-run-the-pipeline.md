@@ -53,6 +53,16 @@ TRIM_OPTS = -s 30 -e 30
 
 Afterwards you can [align](#alignment) the reads.
 
+## Call mutations against normals
+Make a file called `sample_sets.txt` in the root dir of the project and add the sample ids with their normal on the same line separated by spaces, e.g.:
+```
+$ cat sample_sets.txt
+S11P S12P S1N
+S21P S22P S2N
+S3P S3N
+S41P S42P S4N
+S5P S5N
+```
 
 # Executing submodules
 ## A single submodule
