@@ -22,8 +22,8 @@ ABSOLUTE uses copy number data from a variety of different programs, specify whi
 
 ```MEM=4G```
 
-
 ## Run ABSOLUTE
+
 ```
 make absolute_seq
 ```
