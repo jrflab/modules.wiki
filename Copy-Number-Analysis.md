@@ -18,6 +18,11 @@ The default is set to 50. For targeted sequencing, this value can be set lower, 
 ## Choosing input source
 ABSOLUTE uses copy number data from a variety of different programs, specify which one you want to use in the your `config.inc` file. For facets for instance you can add the line: `USE_FACETS_COPYNUM = true` to your `config.inc` file. This variable is used [here in the code](https://github.com/raylim/modules/blob/master/clonality/absoluteSeq.mk#L32). Please see the code for other options of input files. At the time of writing varscan, titan, facets and oncoscan are all supported. 
 
+## Run params
+
+```MEM=4G```
+
+
 ## Run ABSOLUTE
 ```
 make absolute_seq
