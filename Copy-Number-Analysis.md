@@ -1,6 +1,7 @@
 # Facets
 
 ## Run Facets
+
 ```
 make facets
 ```
@@ -20,7 +21,9 @@ ABSOLUTE uses copy number data from a variety of different programs, specify whi
 
 ## Run params
 
-```MEM=4G```
+```
+MEM=4G
+```
 
 ## Run ABSOLUTE
 
