@@ -243,13 +243,13 @@ modules/copy_number/controlFreeCLOHTN.mk
 ### prereqs
 
 ### submakes
-$(call RUN_MAKE_J,modules/sv_callers/defuse.mk,$(NUM_DEFUSE_JOBS
+modules/sv_callers/defuse.mk
 
 ## chimscan
 ### prereqs
 
 ### submakes
-$(call RUN_MAKE_J,modules/sv_callers/chimerascan.mk,$(NUM_CHIMSCAN_JOBS
+modules/sv_callers/chimerascan.mk
 
 ## oncofuse
 ### prereqs
