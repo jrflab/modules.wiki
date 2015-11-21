@@ -112,3 +112,7 @@ make recurrent_mutations
 ```make mutect strelka varscanTN merge_strelka_varscan mutation_summary```
 4. call CNAs
 ```make facets```
+
+# Contingency
+
+``` make {target} USE_CLUSTER=FALSE```
