@@ -116,3 +116,7 @@ make recurrent_mutations
 # Contingency
 
 ``` make {target} USE_CLUSTER=FALSE```
+
+# Cluster Usage
+
+```qstat -u "*"```
