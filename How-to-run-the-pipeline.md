@@ -119,4 +119,8 @@ make recurrent_mutations
 
 # Cluster Usage
 
+## all jobs, all users
 ```qstat -u "*"```
+
+## full job names
+```qstat -r -u {user}```
