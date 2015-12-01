@@ -8,12 +8,16 @@ make facets
 
 ## troubleshooting facets
 
-### potential problems if make facets fails outright
+### potential problems if ```make facets``` fails outright
 * extremely low sequencing depths of either tumor or normal
 * chromosome 23 instead of X (or the other way round, I cannot remember)
 * for some reason, input base count files not perfectly coordinate sorted
 * really noisy data and you would need to lower cval
 * mismatched normal
+
+### potential fixes
+* decrease FACETS_CVAL2 & FACETS_PRE_CVAL
+* decrease FACETS_MIN_NHET
 
 ### If the default facets run results in poor segmentation
 rerun facets with an adjustment flag. for example:
