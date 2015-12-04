@@ -24,6 +24,7 @@ make facets
 #### potential problems
 * sequencing artifacts can be "wavy"
 * 
+
 #### fixes
 * rerun facets with an adjustment flag. for example:
 ```
