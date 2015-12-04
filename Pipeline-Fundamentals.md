@@ -1,5 +1,3 @@
-Welcome to the modules wiki!
-
 # Initialize pipeline
 Assuming you are working on our cluster with all dependencies installed. Go to the project dir and run:
 ```
