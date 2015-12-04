@@ -1,32 +1,41 @@
 # Facets
 
-## Run Facets
+## Running
 
 ```
 make facets
 ```
 
-## troubleshooting facets
+## Troubleshooting
 
-### potential problems if ```make facets``` fails outright
+### if ```make facets``` fails outright
+#### potential problems
 * extremely low sequencing depths of either tumor or normal
 * chromosome 23 instead of X (or the other way round, I cannot remember)
 * for some reason, input base count files not perfectly coordinate sorted
 * really noisy data and you would need to lower cval
 * mismatched normal
 
-### potential fixes
+#### fixes
 * decrease FACETS_CVAL2 & FACETS_PRE_CVAL
 * decrease FACETS_MIN_NHET
 
-### If the default facets run results in poor segmentation
-rerun facets with an adjustment flag. for example:
+### if default parameters result in poor segmentation
+#### potential problems
+* sequencing artifacts can be "wavy"
+* 
+#### fixes
+* rerun facets with an adjustment flag. for example:
 ```
 make -f modules/copy_number/facets.mk FACETS_PRE_CVAL=150
 ```
 The default is set to 50. For targeted sequencing, this value can be set lower, for exomes facets can be set higher. 150 is a reasonable value for very noisy exome data.
 
 [facets documentation](http://biostats.bepress.com/cgi/viewcontent.cgi?article=1030&context=mskccbiostat)
+
+
+***
+
 
 # ABSOLUTE
 ## Choosing input source
