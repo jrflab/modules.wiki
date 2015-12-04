@@ -115,6 +115,8 @@ make recurrent_mutations
 
 ``` make {target} USE_CLUSTER=FALSE```
 
+check the memory used by a dead job while it's still in the queue with ```qacct -j {job name} | grep maxvmem```
+
 # Cluster Usage
 
 ## all jobs, all users
