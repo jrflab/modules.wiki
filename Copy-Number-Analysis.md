@@ -1,5 +1,14 @@
 # Facets
 
+## Useful Info
+* logACR = mafR
+* tcn = naive total copy # estimate / tcn.em is the second-pass correction & should be used
+* lcn = naive lesser copy # estimate / lcn.em is the second-pass correction & should be used
+* Facets does allele-specific calls which Absolute does not do. These are necessary for clonality analysis.
+
+## Preparation Notes
+* Facets needs at least 50-100 read depth
+
 ## Running
 
 ```
@@ -22,7 +31,7 @@ make facets
 
 ### if default parameters result in poor segmentation
 #### potential problems
-* sequencing artifacts can be "wavy"
+* sequencing artifacts can have "wavy" characteristic
 * 
 
 #### fixes
