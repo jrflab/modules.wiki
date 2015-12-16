@@ -86,3 +86,6 @@ If you want to add the cancer cell fraction column of each mutation to the summa
 EXCEL_MERGE_ABSOLUTE = true
 ```
 This variable is used [here in the code](https://github.com/raylim/modules/blob/master/excel/mutationSummary.mk#L19).
+
+## reference material
+[run parameter info](http://www.broadinstitute.org/cancer/software/genepattern/using-hapseg-and-absolute-in-genepattern)
