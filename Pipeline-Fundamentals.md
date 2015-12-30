@@ -106,6 +106,7 @@ You can further adjust what to display in the sufam plots by setting the followi
 SUFAM_PLOT_SAMPLE_ORDER=SAMPLE1 SAMPLE2
 SUFAM_PLOT_MIN_NR_SAMPLES_WITH_MUTATION=2
 ```
+The `SUFAM_PLOT_SAMPLE_ORDER` also allows you to select a subset of samples to be plotted (e.g. no normals).
 They are used in the code [here](https://github.com/jrflab/modules/blob/master/recurrent_mutations/report.mk):
 #### 
 
