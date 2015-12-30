@@ -94,10 +94,20 @@ Generate an excel with all snv and indel mutations
 make mutation_summary
 ```
 ## Recurrent mutations
-Generate a heatmap with all recurrent nonsynonymous mutations in `recurrent_mutations/` as well as tsvs of the data that the plot is based on:
+The recurrent mutations report consists of:
+1. Generate a heatmap with all recurrent nonsynonymous mutations in `recurrent_mutations/` as well as tsvs of the data that the plot is based on.
+2. Run [sufam](https://github.com/inodb/sufam) against all samples using the set of all nonsynonymous mutations combined and plot those in an ipython notebook (also outputted as HTML). This is useful to e.g. get an idea of why certain mutations were not called in other samples.
+To command is:
 ```
 make recurrent_mutations
 ```
+You can further adjust what to display in the sufam plots by setting the following variables in `config.inc` of the project's root dir:
+```
+SUFAM_PLOT_SAMPLE_ORDER=SAMPLE1 SAMPLE2
+SUFAM_PLOT_MIN_NR_SAMPLES_WITH_MUTATION=2
+```
+
+#### 
 
 
 # Case-Specific Workflows
