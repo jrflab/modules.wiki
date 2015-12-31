@@ -1,1 +1,1 @@
-Welcome to the modules wiki. This is a pipeline for processing and analysis of NextGen sequencing data. You can get started at the [Pipeline fundamentals page.](https://github.com/jrflab/modules/wiki/Pipeline-fundamentals).
+Welcome to the modules wiki. The modules repo incorporates a pipeline for processing of NextGen sequencing data as well as downstream analysis. You can get started at the [dry lab orientation]() page, or find some of our most used workflows at [pipeline fundamentals](https://github.com/jrflab/modules/wiki/Pipeline-fundamentals).
