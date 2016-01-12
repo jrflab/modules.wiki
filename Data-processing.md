@@ -36,6 +36,6 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   5. Regenerate md5 hash file.
      ```md5sum bam/sample3.bam > bam/sample3.bam.md5```
 
-  5. Move sample back to bam directory.
+  5. Move processed sample back to bam directory.
 
      ```mv merged_bam/sample3.bam bam/sample3.bam```
