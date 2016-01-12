@@ -20,6 +20,9 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
 
      ```make process_bam MERGE_SPLIT_BAMS=true```
      sample3.bam should now be located in the bam/ directory
+  4. Move processed sample back to bam directory.
+
+     ```mv merged_bam/sample3.bam bam/sample3.bam```
 
 ### Fixing bam read groups
 
@@ -37,9 +40,6 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   4. Regenerate md5 hash file.
 
      ```md5sum bam/sample3.bam > bam/sample3.bam.md5```
-  5. Move processed sample back to bam directory.
-
-     ```mv merged_bam/sample3.bam bam/sample3.bam```
 
 ### Remove downstream files if needed
 ```
