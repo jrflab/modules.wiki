@@ -1,6 +1,10 @@
 ### header for mutation_summary.xlxs
 
-
 | current | CHROM | POS | TUMOR_SAMPLE | NORMAL_SAMPLE | ANN[*].GENE | ANN[*].HGVS_P | ANN[*].HGVS_C | ANN[*].EFFECT | TUMOR_MAF | NORMAL_MAF | TUMOR.DP | NORMAL.DP | dbNSFP_ExAC_Adj_AF | dbNSFP_MutationTaster_pred | cancer_gene_census | kandoth | lawrence | hap_insuf | REF | ALT | ANN[*].IMPACT |
 |---------|-------|-----|--------------|---------------|-------------|---------------|---------------|---------------|-----------|------------|----------|-----------|--------------------|-----------------------------|--------------------|---------|----------|-----------|-----|-----|---------------|
-| proposed | CHROM | POS | TUMOR_SAMPLE | NORMAL_SAMPLE | GENE | AA_CHANGE | BASE_CHANGE | EVENT_EFFECT | TUMOR_MAF | NORMAL_MAF | TUMOR_DP | NORMAL_DP | dbNSFP_ExAC_Adj_AF ?? | MUT_TASTER_PRED | CANCER_GENE_CENSUS | KANDOTH | LAWRENCE | HAP_INSUFFICIENT | REF_BASE | ALT_BASE | EVENT_IMPACT |
+| proposed | CHROM | POS | TUMOR_SAMPLE | NORMAL_SAMPLE | GENE | AA_CHANGE | BASE_CHANGE | EVENT_EFFECT | TUMOR_MAF | NORMAL_MAF | TUMOR_DP | NORMAL_DP | dbNSFP_ExAC_Adj_AF ?? | MUT_TASTER_PRED | CG_CENSUS | KANDOTH | LAWRENCE | HAP_INSUFFICIENT | REF_BASE | ALT_BASE | EVENT_IMPACT |
+
+### Additional items
+
+Absolute results - Allele-specific CN, CCF
+Pathway association?
