@@ -51,6 +51,6 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
 ### Remove downstream files if needed
 
 ```
-find mutect strelka varscan snp_vcf facets -name "*sample1*" -o -name "*sample2*" | xargs -I {} rm -rf {}; \
+find mutect strelka varscan snp_vcf tables facets -name "*sample1*" -o -name "*sample2*" | xargs -I {} rm -rf {}; \
 rm -rf alltables excel
 ```
