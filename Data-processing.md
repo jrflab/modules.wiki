@@ -39,3 +39,10 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   5. Move processed sample back to bam directory.
 
      ```mv merged_bam/sample3.bam bam/sample3.bam```
+
+### Remove downstream files if needed
+```
+find mutect strelka varscan snp_vcf facets -name "*13-MGA*" | xargs -I {} rm -rf {}; \
+find alltables -name "*mutect*" | xargs -I {} rm -rf {}; \
+rm -rf excel
+```
