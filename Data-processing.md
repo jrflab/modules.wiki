@@ -7,10 +7,8 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   1. Ensure the samples you would like to combine are in the bam/ directory.
   2. In samples.split.txt, located in the root directory, add the following lines:
 
-     ```
-     sample3.bam sample1.bam
-     sample3.bam sample2.bam
-     ```
+     ```sample3.bam sample1.bam
+     sample3.bam sample2.bam```
   3. Execute the make target to merge:
 
      ```make process_bam```
@@ -29,9 +27,7 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
      ```make merge_rg```
   4. Remove the bam index file and reindex to new read groups.
 
-     ```
-     rm bam/sample3.bam.bai; \
-     samtools index bam/sample3.bam
-     ```
+     ```rm bam/sample3.bam.bai; \
+     samtools index bam/sample3.bam```
   5. Regenerate md5 hash file.
      ```md5sum bam/sample3.bam > bam/sample3.bam.md5```
