@@ -10,3 +10,5 @@
 * Absolute results - Allele-specific CN, CCF
 * Pyclone clonal estimates
 * Pathway association?
+* Per-subset tables
+* Per-sample tables
