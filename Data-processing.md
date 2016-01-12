@@ -14,6 +14,7 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   3. Execute the make target to merge:
 
      ```make process_bam MERGE_SPLIT_BAMS=true```
+
      sample3.bam should now be located in the bam/ directory
 
 ### Fixing bam read groups
