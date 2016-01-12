@@ -2,7 +2,7 @@
 
 ### Merge bams
 
-This example will take two bam files, sample1.bam + sample2.bam, and combine them into a new sample3.bam.
+This example will take two bam files, sample1.bam + sample2.bam, and combine them into a new sample3.bam file.
 
 1. Ensure the samples you would like to combine are in the bam/ directory.
 
