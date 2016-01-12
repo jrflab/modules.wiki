@@ -12,21 +12,26 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
      sample3.bam sample2.bam
      ```
   3. Execute the make target to merge:
+
      ```make process_bam```
      sample3.bam should now be located in the bam/ directory
 
 ### Fixing bam read groups
 
   1. Create merged_bam directory in the root project directory if it does not yet exist:
+
      ```mkdir merged_bam```
   2. Sim-link the merged bam to the merged_bam directory.
+
      ```ln -s bam/sample3.bam merged_bam/sample3.bam```
   3. Execute the make target to fix read grops:
+
      ```make merge_rg```
   4. Remove the bam index file and reindex to new read groups.
+
      ```
      rm bam/sample3.bam.bai; \
      samtools index bam/sample3.bam
      ```
-  5. Regenerate md5 hash file
+  5. Regenerate md5 hash file.
      ```md5sum bam/sample3.bam > bam/sample3.bam.md5```
