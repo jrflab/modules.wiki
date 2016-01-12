@@ -26,7 +26,7 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
      ```ln -s bam/sample3.bam merged_bam/sample3.bam```
   3. Execute the make target to fix read grops:
 
-     ```make merge_rg```
+     ```make fix_rg```
   4. Remove the bam index file and reindex to new read groups.
 
      ```
