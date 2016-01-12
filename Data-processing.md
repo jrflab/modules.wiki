@@ -5,18 +5,13 @@
 This example will take two bam files, sample1.bam + sample2.bam, and combine them into a new sample3.bam file.
 
 1. Ensure the samples you would like to combine are in the bam/ directory.
-
 2. In samples.split.txt, located in the root directory, add the following lines:
-
 ```
 sample3.bam sample1.bam
 sample3.bam sample2.bam
 ```
-
 3. Execute the make target to merge:
-
 ```make process_bam```
-
 sample3.bam should now be located in the bam/ directory
 
 ### Fixing bam read groups
