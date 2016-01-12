@@ -1,6 +1,6 @@
 ## Combining bam files
 
-### Merge bams
+### Merging bams
 
 This example will take two bam files, sample1.bam + sample2.bam, and combine them into a new sample3.bam file.
 
