@@ -21,9 +21,9 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
   1. Create merged_bam directory in the root project directory if it does not yet exist:
 
      ```mkdir merged_bam```
-  2. Sim-link the merged bam to the merged_bam directory.
+  2. Move new bam file to the merged_bam directory.
 
-     ```ln -s bam/sample3.bam merged_bam/sample3.bam```
+     ```mv bam/sample3.bam merged_bam/sample3.bam```
   3. Execute the make target to fix read grops:
 
      ```make fix_rg```
@@ -35,3 +35,6 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
      ```
   5. Regenerate md5 hash file.
      ```md5sum bam/sample3.bam > bam/sample3.bam.md5```
+
+  5. Move sample back to bam directory.
+     ```mv merged_bam/sample3.bam bam/sample3.bam```
