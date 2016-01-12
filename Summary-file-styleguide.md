@@ -4,15 +4,15 @@
 |---------|-------|-----|--------------|---------------|-------------|---------------|---------------|---------------|-----------|------------|----------|-----------|--------------------|-----------------------------|--------------------|---------|----------|-----------|-----|-----|---------------|
 | proposed | CHROM | POS | TUMOR_SAMPLE | NORMAL_SAMPLE | GENE | AA_CHANGE | BASE_CHANGE | EVENT_EFFECT | TUMOR_MAF | NORMAL_MAF | TUMOR_DP | NORMAL_DP | dbNSFP_ExAC_Adj_AF ?? | MUT_TASTER_PRED | CG_CENSUS | KANDOTH | LAWRENCE | HAP_INSUFFICIENT | REF_BASE | ALT_BASE | EVENT_IMPACT |
 
-### Potential additions
+### Additions
 
-#### Add to table
+#### Columns
 * Facets CN assignment via segment lookup
 * Absolute results - Allele-specific CN, CCF
 * Pyclone clonal estimates
 * Pathway association?
 
-#### Additional outputs
+#### Files
 * Per-sample subset tables
 * Per-sample tables
 * .tsv versions
