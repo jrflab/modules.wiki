@@ -6,5 +6,7 @@
 
 ### Additional items
 
-Absolute results - Allele-specific CN, CCF
-Pathway association?
+* Facets CN assignment via segment lookup
+* Absolute results - Allele-specific CN, CCF
+* Pyclone clonal estimates
+* Pathway association?
