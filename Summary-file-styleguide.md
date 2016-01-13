@@ -6,11 +6,15 @@
 
 ### Additions
 
+#### Reference guide
+* Short explanation of each column & which algorithm it came from.
+
 #### Columns
 * Facets CN assignment via segment lookup
 * Absolute results - Allele-specific CN, CCF
 * Pyclone clonal estimates
 * Pathway association?
+* DBSNP & other database status
 
 We should be keeping REF/ALT & TUMOR/NORMAL labeled consistently. 'NORMAL.DP' above actually refers to REF depth.
 
