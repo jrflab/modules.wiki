@@ -23,3 +23,7 @@ This example will take two bam files, sample1.bam + sample2.bam, and combine the
 find mutect strelka varscan snp_vcf tables facets -name "*sample1*" -o -name "*sample2*" | xargs -I {} rm -rf {}; \
 rm -rf alltables excel
 ```
+
+## Fixing read groups
+
+To fix read groups for bams obtained by from a collaborator or elsewhere, place the bams in `unprocessed_bam` and ensure the names of the bams to be processed are in `samples.txt` or whatever the `SAMPLE_FILE` is set to and run `make fix_rg`.
