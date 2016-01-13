@@ -12,6 +12,8 @@
 * Pyclone clonal estimates
 * Pathway association?
 
+We should be keeping REF/ALT & TUMOR/NORMAL labeled consistently. 'NORMAL.DP' above actually refers to REF depth.
+
 #### Files
 * Per-sample subset tables
 * Per-sample tables
