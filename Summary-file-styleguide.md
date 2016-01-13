@@ -10,6 +10,7 @@
 * Short explanation of each column & which algorithm it came from.
 
 #### Columns
+* Quality of tumor & normal call at each position
 * Facets CN assignment via segment lookup
 * Absolute results - Allele-specific CN, CCF
 * Pyclone clonal estimates
