@@ -16,8 +16,7 @@
 * Pyclone clonal estimates
 * Pathway association?
 * DBSNP & other database status
-
-We should be keeping REF/ALT & TUMOR/NORMAL labeled consistently. 'NORMAL.DP' above actually refers to REF depth.
+* Calculate T/N Ref/Alt depth from MAF + depth so we don't have to keep doing this.
 
 #### Files
 * Per-sample subset tables
