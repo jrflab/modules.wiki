@@ -1,4 +1,6 @@
-# creating initial conda environment (replace VERSION with desired version or omit)
+# creating initial conda environment
+
+(replace VERSION with desired version or omit)
 
 ```
 conda create --file modules/conda_env/jrflab_modules_env.txt --path ~/share/usr/anaconda-envs/jrflab-modules-VERSION
