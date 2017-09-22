@@ -1,8 +1,8 @@
-# MySQL database description
+# Database description
 
 The MySQL database contains CHASM, and Ensembl.
 
-# running the mysql database
+# Running the mysql database
 
 ## on Hal
 We use a docker image, and it runs on one particular node: cpu-6-2 (this can be changed in `config.inc`).
