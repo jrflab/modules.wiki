@@ -1,4 +1,4 @@
-# content of the MySQL database
+# MySQL database description
 
 The MySQL database contains CHASM, and Ensembl.
 
